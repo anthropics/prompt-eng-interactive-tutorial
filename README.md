@@ -1,5 +1,7 @@
 # Welcome to Anthropic's Prompt Engineering Interactive Tutorial
 
+[ **English** | [中文](README.zh.md) ]
+
 ## Course introduction and goals
 
 This course is intended to provide you with a comprehensive step-by-step understanding of how to engineer optimal prompts within Claude.
