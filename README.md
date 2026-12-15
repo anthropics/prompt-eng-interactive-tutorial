@@ -1,3 +1,5 @@
+> ⚠ **No longer maintained.** This tutorial was written for models that have been retired, and this repository will be archived on or after December 21, 2026. See [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) and [Claude Academy](https://academy.claude.com).
+
 # Welcome to Anthropic's Prompt Engineering Interactive Tutorial
 
 ## Course introduction and goals
